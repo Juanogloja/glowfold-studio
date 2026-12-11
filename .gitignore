@@ -1,0 +1,4 @@
+__pycache__/
+dist/apps/energia-manos/vendor/
+dist/apps/triptico-3d/vendor/
+.DS_Store

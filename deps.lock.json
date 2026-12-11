@@ -1,0 +1,197 @@
+{
+  "format": 1,
+  "sources": [
+    {
+      "url": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.32.tgz",
+      "group": "energia-manos",
+      "archive": true,
+      "size": 6939067,
+      "sha256": "b362a2b56aafcce7857047c25dc8fd69612fd8e75018e264717d24290e7815c1",
+      "files": [
+        {
+          "path": "vision_bundle.mjs",
+          "member": "package/vision_bundle.mjs",
+          "bytes": 137160,
+          "sha256": "de83c48ff329717a27aeb528d5ef5f47f077c628a5302dc483aca5b513e7464b"
+        },
+        {
+          "path": "wasm/vision_wasm_internal.js",
+          "member": "package/wasm/vision_wasm_internal.js",
+          "bytes": 204816,
+          "sha256": "6f6b86509cf9e163ea1cfec7edc8cf53732699c04781e4c21c557c1ba402310e"
+        },
+        {
+          "path": "wasm/vision_wasm_internal.wasm",
+          "member": "package/wasm/vision_wasm_internal.wasm",
+          "bytes": 11453626,
+          "sha256": "cb3ec20026a9aecc2a81a93c25630ceb5389297ddb7a5f0bd61dd09cde606b9b"
+        },
+        {
+          "path": "wasm/vision_wasm_nosimd_internal.js",
+          "member": "package/wasm/vision_wasm_nosimd_internal.js",
+          "bytes": 204669,
+          "sha256": "9f8fc960e363f0fb2f42f7937b97ae9cf9a5630490f71031fa90caa9bb121938"
+        },
+        {
+          "path": "wasm/vision_wasm_nosimd_internal.wasm",
+          "member": "package/wasm/vision_wasm_nosimd_internal.wasm",
+          "bytes": 10647962,
+          "sha256": "924274fcd5ac8985f6570a8573e7971b7bd2d580ba1b8f3beb0ba8f95db6347c"
+        }
+      ]
+    },
+    {
+      "url": "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task",
+      "group": "energia-manos",
+      "archive": false,
+      "size": 7819105,
+      "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+      "files": [
+        {
+          "path": "hand_landmarker.task",
+          "member": null,
+          "bytes": 7819105,
+          "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/google-ai-edge/mediapipe/v0.10.32/LICENSE",
+      "group": "energia-manos",
+      "archive": false,
+      "size": 12331,
+      "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "member": null,
+          "bytes": 12331,
+          "sha256": "8707eef0533987efc5b155d64761eeb6e20793f50b9bd1a68dad1cf4719d0ed8"
+        }
+      ]
+    },
+    {
+      "url": "https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-5.6.205.tgz",
+      "group": "triptico-3d",
+      "archive": true,
+      "size": 10379577,
+      "sha256": "e196561c11faacf04e224e177b5d792619136cec5bd2274d8c743e577239ebc7",
+      "files": [
+        {
+          "path": "LICENSE",
+          "member": "package/LICENSE",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "pdf.min.mjs",
+          "member": "package/legacy/build/pdf.min.mjs",
+          "bytes": 491666,
+          "sha256": "0d29c4871eff0b72f3896825f2673ddf7dfbccf815a7095a5d14f5aa68fab0e5"
+        },
+        {
+          "path": "pdf.worker.min.mjs",
+          "member": "package/legacy/build/pdf.worker.min.mjs",
+          "bytes": 1298206,
+          "sha256": "7fc442c268d107d656755252cf38c422a88e825b7f0caaac6a5f58364dff4179"
+        },
+        {
+          "path": "standard_fonts/FoxitDingbats.pfb",
+          "member": "package/standard_fonts/FoxitDingbats.pfb",
+          "bytes": 29513,
+          "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed"
+        },
+        {
+          "path": "standard_fonts/FoxitFixed.pfb",
+          "member": "package/standard_fonts/FoxitFixed.pfb",
+          "bytes": 17597,
+          "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b"
+        },
+        {
+          "path": "standard_fonts/FoxitFixedBold.pfb",
+          "member": "package/standard_fonts/FoxitFixedBold.pfb",
+          "bytes": 18055,
+          "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603"
+        },
+        {
+          "path": "standard_fonts/FoxitFixedBoldItalic.pfb",
+          "member": "package/standard_fonts/FoxitFixedBoldItalic.pfb",
+          "bytes": 19151,
+          "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d"
+        },
+        {
+          "path": "standard_fonts/FoxitFixedItalic.pfb",
+          "member": "package/standard_fonts/FoxitFixedItalic.pfb",
+          "bytes": 18746,
+          "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876"
+        },
+        {
+          "path": "standard_fonts/FoxitSerif.pfb",
+          "member": "package/standard_fonts/FoxitSerif.pfb",
+          "bytes": 19469,
+          "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35"
+        },
+        {
+          "path": "standard_fonts/FoxitSerifBold.pfb",
+          "member": "package/standard_fonts/FoxitSerifBold.pfb",
+          "bytes": 19395,
+          "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80"
+        },
+        {
+          "path": "standard_fonts/FoxitSerifBoldItalic.pfb",
+          "member": "package/standard_fonts/FoxitSerifBoldItalic.pfb",
+          "bytes": 20733,
+          "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10"
+        },
+        {
+          "path": "standard_fonts/FoxitSerifItalic.pfb",
+          "member": "package/standard_fonts/FoxitSerifItalic.pfb",
+          "bytes": 21227,
+          "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9"
+        },
+        {
+          "path": "standard_fonts/FoxitSymbol.pfb",
+          "member": "package/standard_fonts/FoxitSymbol.pfb",
+          "bytes": 16729,
+          "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539"
+        },
+        {
+          "path": "standard_fonts/LICENSE_FOXIT",
+          "member": "package/standard_fonts/LICENSE_FOXIT",
+          "bytes": 1553,
+          "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+        },
+        {
+          "path": "standard_fonts/LICENSE_LIBERATION",
+          "member": "package/standard_fonts/LICENSE_LIBERATION",
+          "bytes": 4414,
+          "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+        },
+        {
+          "path": "standard_fonts/LiberationSans-Bold.ttf",
+          "member": "package/standard_fonts/LiberationSans-Bold.ttf",
+          "bytes": 137052,
+          "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc"
+        },
+        {
+          "path": "standard_fonts/LiberationSans-BoldItalic.ttf",
+          "member": "package/standard_fonts/LiberationSans-BoldItalic.ttf",
+          "bytes": 135124,
+          "sha256": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d"
+        },
+        {
+          "path": "standard_fonts/LiberationSans-Italic.ttf",
+          "member": "package/standard_fonts/LiberationSans-Italic.ttf",
+          "bytes": 162036,
+          "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512"
+        },
+        {
+          "path": "standard_fonts/LiberationSans-Regular.ttf",
+          "member": "package/standard_fonts/LiberationSans-Regular.ttf",
+          "bytes": 139512,
+          "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
+        }
+      ]
+    }
+  ]
+}

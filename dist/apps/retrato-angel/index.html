@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Halo Portrait · Juano Labs</title><link rel="stylesheet" href="../../app.css"><link rel="stylesheet" href="retrato.css"><script defer src="../../visual-bridge.js"></script><script defer src="retrato.js"></script></head>
+<body><main class="shell angel-shell">
+<header class="top angel-top"><a href="../../index.html">← Juano Labs</a><span class="eyebrow">GLOWFOLD STUDIO · PORTRAIT</span></header>
+<h1>Halo <em>Portrait</em></h1>
+<p class="angel-intro">Frame your photo with ivory lilies and animated wings. Your photo stays on your device, and the effect doesn't change your face or hair.</p>
+<div class="angel-editor">
+ <section class="angel-preview" aria-label="Portrait preview">
+  <div class="angle-frame"><canvas id="lienzo" width="768" height="960" role="img" aria-label="Fantasy portrait with a black sky, animated wings, and ivory lilies">Preview of the finished portrait.</canvas></div>
+  <div class="angel-preview-meta"><span id="origen">Illustrated sample portrait</span><span>4:5 · 768 × 960</span></div>
+ </section>
+ <section class="panel angel-panel" aria-labelledby="controles-titulo">
+  <h2 id="controles-titulo">Create your portrait</h2>
+  <label class="angel-upload field" for="foto"><span>＋</span> Choose a photo</label>
+  <input id="foto" type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" class="visually-hidden">
+  <div class="actions angel-actions"><button type="button" id="captura" hidden>Use a Palm Spark snapshot</button></div>
+  <p class="angel-hint">JPG, PNG, or WebP · up to 20 MB. The edges are softened; the photo's background is not removed.</p>
+  <fieldset><legend>Adjust the framing</legend>
+   <label for="escala">Photo size <output id="o-escala" for="escala">100 %</output></label><input id="escala" type="range" min="55" max="210" value="100" aria-label="Photo size">
+   <label for="px">Horizontal photo position <output id="o-px" for="px">0</output></label><input id="px" type="range" min="-180" max="180" value="0">
+   <label for="py">Vertical photo position <output id="o-py" for="py">0</output></label><input id="py" type="range" min="-170" max="170" value="0">
+   <label for="alas">Wing size <output id="o-alas" for="alas">100 %</output></label><input id="alas" type="range" min="70" max="132" value="100">
+   <label for="altura">Wing height <output id="o-altura" for="altura">0</output></label><input id="altura" type="range" min="-120" max="120" value="0">
+  </fieldset>
+  <div class="actions angel-actions"><button type="button" id="pausa" aria-pressed="false">Pause wings</button><button type="button" id="restaurar">Reset framing</button></div>
+  <div class="actions angel-actions"><button type="button" id="png">Download PNG</button><button type="button" id="video" hidden>Download 4-second video</button></div>
+  <div class="actions angel-actions"><button type="button" id="triptico" hidden>Use portrait in Foldspace 3D →</button></div>
+  <p class="result" id="aviso" role="status" aria-live="polite"></p>
+  <p class="angel-ig"><a href="https://www.instagram.com/diegx_xd_gl/" target="_blank" rel="noopener noreferrer">More experiments: @diegx_xd_gl ↗</a></p>
+ </section>
+</div>
+</main></body></html>

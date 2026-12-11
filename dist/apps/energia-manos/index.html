@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Create a ball of energy that follows your palm. Try it with your camera, mouse, or touch.">
+<title>Palm Spark · Juano Labs</title>
+<link rel="stylesheet" href="../../app.css"><link rel="stylesheet" href="style.css">
+</head>
+<body><main id="app">
+<nav class="return" aria-label="Navigation"><a href="../../index.html">← Juano Labs</a><span>EXPERIMENT / AUGMENTED REALITY</span></nav>
+<header><div><div class="pre"><i></i> EFFECTS STUDIO</div><h1>Palm<br>Spark<span>.</span></h1><p class="intro">A ball of light and particles that moves with you.</p></div><div class="private"><b>PRIVATE</b><span>Runs in your browser</span></div></header>
+<div class="layout">
+<section class="stage" id="stage" tabindex="0" aria-label="Energy effect. Use your pointer, touch, or the arrow keys to move it.">
+<video id="video" autoplay muted playsinline aria-hidden="true"></video><canvas id="fx" aria-hidden="true"></canvas>
+<div class="vignette"></div><div class="hud"><span id="state" data-state="demo" role="status">DEMO · CAMERA OFF</span><button id="full" title="Full screen" aria-label="Full screen" type="button">⛶</button></div>
+<div class="frame corners" aria-hidden="true"></div><div class="hint" id="hint">Drag, tap, or use the arrow keys to move the orb.</div>
+<div class="meter"><span>CHARGE</span><div class="track" id="meter" role="progressbar" aria-label="Energy charge" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fill"></i></div></div>
+</section>
+<aside aria-label="Energy controls">
+<div class="minor">EFFECT CONTROLS</div><h2>Open your palm.</h2>
+<p id="msg">Try the effect without a camera, or turn it on to track your hand.</p>
+<button class="lab-primary" id="start" type="button">Turn on camera <span aria-hidden="true">↗</span></button>
+<div class="row"><button id="demo" type="button" class="secondary">Demo without camera</button><button id="stop" type="button" class="secondary" disabled>Turn off camera</button></div>
+<div class="fields"><label for="size">Orb size <output id="sizeValue">100%</output></label><input id="size" type="range" min="60" max="175" value="100"><label class="toggle"><input id="mirror" type="checkbox" checked> Mirror camera</label></div>
+<div class="guide"><strong>Three moves</strong><ol><li>Open your palm in front of the camera.</li><li>Bring your other hand closer to charge the orb faster.</li><li>Close your hand to make the orb disappear.</li></ol></div>
+<div class="transfer"><button id="transfer" class="secondary" type="button" hidden>Use a snapshot in Halo Portrait ↗</button><p id="transfer-status" role="status"></p></div>
+</aside></div>
+<footer><p>The camera turns on only with your permission. No video is recorded or images uploaded. If you send a snapshot to Halo Portrait, it stays in this browser.</p><p><a href="vendor/LICENSE.txt">MediaPipe license</a> · <a href="https://www.instagram.com/diegx_xd_gl/" rel="noopener noreferrer" target="_blank">More experiments: @diegx_xd_gl</a></p></footer>
+</main><script defer src="../../visual-bridge.js"></script><script type="module" src="app.mjs"></script></body></html>

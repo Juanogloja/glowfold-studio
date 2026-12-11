@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foldspace 3D · Juano Labs</title>
+<meta name="description" content="Turn a two-sided brochure into a 3D mockup you can unfold, rotate, and zoom.">
+<link rel="stylesheet" href="../../app.css">
+<link rel="stylesheet" href="viewer.css">
+<script defer src="../../visual-bridge.js"></script>
+<script type="module" src="viewer.mjs"></script>
+</head>
+<body><main class="shell triptico">
+<div class="top"><a href="../../index.html">← Juano Labs</a><a href="https://www.instagram.com/diegx_xd_gl/" target="_blank" rel="noopener noreferrer">Follow @diegx_xd_gl ↗</a></div>
+<header><p class="eyebrow">DESIGN / LOCAL VIEWER</p><h1>Foldspace <em>3D</em></h1><p>Unfold, rotate, and check your brochure before sending it to print.</p></header>
+<div class="viewer-grid">
+<section class="panel viewer" aria-labelledby="viewer-title">
+<div class="view-top"><h2 id="viewer-title">3D preview</h2><span class="view-badge" id="design-badge">Sample design</span></div>
+<div class="stage" id="stage" tabindex="0" aria-label="Interactive tri-fold brochure viewer" aria-describedby="drag-help">
+<div class="stage-gloss" aria-hidden="true"></div><div class="ground" aria-hidden="true"></div>
+<div class="center" aria-hidden="true"><div class="camera" id="camera"><div class="sheet" id="sheet">
+<div class="leaf wing-left" id="wing-left"><div class="face front"></div><div class="face back"></div></div>
+<div class="leaf wing-center"><div class="face front"></div><div class="face back"></div></div>
+<div class="leaf wing-right" id="wing-right"><div class="face front"></div><div class="face back"></div></div>
+</div></div></div>
+<div class="stage-label" aria-hidden="true"><span>INTERACTIVE VIEW</span><span>3 PANELS</span></div>
+</div>
+<p class="drag-help" id="drag-help">Drag to rotate. Use two fingers to zoom or pan, or use the arrow keys to rotate.</p>
+<div class="controls">
+<div class="field"><label for="fold">Unfold <output for="fold" id="fold-value">64 %</output></label><input id="fold" type="range" min="0" max="100" value="64" aria-label="Brochure opening"><small>Closed <span style="float:right">Open</span></small></div>
+<div class="field"><label for="zoom">Zoom <output for="zoom" id="zoom-value">100 %</output></label><input id="zoom" type="range" min="70" max="230" value="100" aria-label="Zoom"></div>
+</div>
+<div class="actions view-actions"><button type="button" id="open-all">Open</button><button type="button" id="close-all">Fold</button><button type="button" id="show-front" aria-pressed="true">Exterior</button><button type="button" id="show-back" aria-pressed="false">Interior</button><button type="button" id="reset">Reset view</button></div>
+</section>
+<section class="panel source" aria-labelledby="source-title">
+<p class="eyebrow">IMPORT DESIGN</p><h2 id="source-title">Your brochure</h2>
+<p>Import a two-page PDF or choose one image for each side. Each page should be landscape and show all three panels together.</p>
+<div class="field"><label for="pdf">Two-page PDF</label><input id="pdf" type="file" accept="application/pdf,.pdf"><small>Page 1: exterior. Page 2: interior.</small></div>
+<div class="divider"><span>OR TWO IMAGES</span></div>
+<div class="field"><label for="front">Exterior image</label><input id="front" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg"></div>
+<div class="field"><label for="back">Interior image</label><input id="back" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg"></div>
+<div class="status-box" role="status" id="status">The sample is ready to rotate and unfold.</div>
+<div class="actions"><button type="button" id="use-demo">Restore sample</button></div>
+<div class="actions" id="bridge-actions" hidden><button type="button" id="bridge-use">Use workshop portrait</button></div>
+<p class="privacy">Up to 25 MB per file. Each side is split into three equal panels. Your files are processed in your browser and are never uploaded.</p>
+<a class="privacy" href="vendor/AVISO.txt">About the PDF reader</a>
+</section>
+</div>
+</main></body></html>

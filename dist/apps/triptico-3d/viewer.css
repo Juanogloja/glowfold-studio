@@ -1,0 +1,41 @@
+.triptico{max-width:1260px}
+.triptico header{margin:1.5rem 0 1.6rem}
+.triptico header h1 em{color:var(--accent,#ffad91);font:italic normal .94em var(--serif,Georgia)}
+.triptico header p:last-child{color:var(--muted,#c3b5aa)}
+.viewer-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(245px,1fr);gap:1rem;align-items:start}
+.viewer,.source{min-width:0}
+.view-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.8rem}
+.view-top h2,.source h2{margin:0}
+.view-badge{font:600 .72rem var(--mono,monospace);color:var(--accent-soft,#ffdbcc);border:1px solid var(--line,#51453e);padding:.35rem .55rem;border-radius:999px}
+.stage{height:clamp(320px,39vw,535px);position:relative;overflow:hidden;isolation:isolate;touch-action:none;overscroll-behavior:contain;user-select:none;cursor:grab;background:radial-gradient(ellipse at 44% 30%,#f5e7d7 0%,#e1c9b5 50%,#bda38f 100%);border-radius:.65rem}
+.stage:active{cursor:grabbing}
+.stage:focus-visible{outline-color:#513289;outline-offset:-3px}
+.stage-gloss{position:absolute;inset:0;background:linear-gradient(166deg,#fff3e747,transparent 38%,#553b4820);pointer-events:none}
+.stage-label{position:absolute;bottom:.72rem;inset-inline:.72rem;display:flex;justify-content:space-between;gap:.5rem;color:#362827;font:700 .66rem/1.2 var(--mono,monospace);letter-spacing:.025em;pointer-events:none}
+.ground{position:absolute;left:12%;right:12%;height:15%;top:73%;background:#47324165;border-radius:50%;transform:scaleY(.55);filter:blur(24px);pointer-events:none}
+.center,.camera,.sheet,.leaf{position:absolute;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;pointer-events:none}
+.center{inset:0;perspective:1100px;perspective-origin:50% 43%}
+.camera{left:50%;top:47%}
+.sheet{--paper-w:400px;--paper-h:283px;width:var(--paper-w);height:var(--paper-h);left:calc(var(--paper-w) / -2);top:calc(var(--paper-h) / -2);transform-origin:50% 50%}
+.leaf{width:calc(100% / 3);height:100%;top:0}
+.wing-left{left:0;transform-origin:right center}
+.wing-center{left:calc(100% / 3)}
+.wing-right{left:calc(200% / 3);transform-origin:left center}
+.face{position:absolute;inset:0;background-color:#f9f2ea;background-repeat:no-repeat;background-size:300% 100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;outline:.35px solid #704b382e}
+.front{transform:translateZ(.35px)}
+.back{transform:rotateY(180deg) translateZ(.35px)}
+.face::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#271e2928 0%,transparent 8%,transparent 91%,#271e2926 100%);opacity:var(--shade,.42);pointer-events:none}
+.drag-help,.privacy{font-size:.83rem;color:var(--muted,#c3b5aa)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.controls label{display:flex;justify-content:space-between;gap:.25rem}
+.controls input[type=range]{appearance:auto;inline-size:100%;padding:0;min-height:26px;border:0;background:transparent;accent-color:var(--accent,#ffad91)}
+.view-actions{gap:.4rem}
+.view-actions button{font-size:.82rem;padding:.55rem .65rem}
+.view-actions button[aria-pressed=true]{background:var(--accent-soft,#ffdbcc);color:var(--ink,#171514);border-color:transparent}
+.status-box{border-inline-start:3px solid var(--accent,#ffad91);color:var(--text,#f5eee7);background:#ffffff0c;padding:.6rem .75rem;margin:.9rem 0;font-size:.84rem;overflow-wrap:anywhere}
+.divider{display:flex;align-items:center;gap:.65rem;font:600 .68rem/1.15 var(--mono,monospace);color:var(--muted,#c3b5aa);margin:1.15rem 0 .7rem}
+.divider::before,.divider::after{content:"";height:1px;flex:1;background:var(--line,#51453e)}
+.source input[type=file]{min-width:0;font-size:.83rem}
+.source input::file-selector-button{color:var(--ink,#171514);background:var(--accent-soft,#ffdbcc);border:0;border-radius:.3rem;font:inherit;font-weight:680;margin-inline-end:.55rem;padding:.45rem .55rem;cursor:pointer}
+@media(max-width:780px){.viewer-grid{grid-template-columns:1fr}.stage{height:clamp(275px,65vw,460px)}.triptico header{margin-block:1.2rem}}
+@media(max-width:380px){.controls{gap:.55rem}.stage-label{font-size:.55rem}.view-actions button{font-size:.77rem}}
