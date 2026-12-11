@@ -1,10 +1,17 @@
-# Glowfold Studio
+<div align="center">
+
+# 🪽 Glowfold Studio
 
 **Make a spark. Give it wings. Fold it into a cover.**
+<br>**Crea una chispa con tus manos, dale alas y conviértela en portada 3D.**
 
-[Try the live demo](https://juano-labs.juano-xd-gl.chatgpt.site/apps/taller-visual/) · [Follow @diegx_xd_gl on Instagram](https://www.instagram.com/diegx_xd_gl/)
+[![Demo](https://img.shields.io/badge/▶_Live_demo-GitHub_Pages-ff3d81?style=for-the-badge)](https://juanogloja.github.io/glowfold-studio/) [![Instagram](https://img.shields.io/badge/@diegx__xd__gl-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/diegx_xd_gl/) [![Stars](https://img.shields.io/github/stars/Juanogloja/glowfold-studio?style=for-the-badge&color=ffa53b)](https://github.com/Juanogloja/glowfold-studio/stargazers)
 
-![Glowfold Studio: Capture, portrait, and folding cover](https://juano-labs.juano-xd-gl.chatgpt.site/apps/taller-visual/compartir.jpg)
+<a href="https://juanogloja.github.io/glowfold-studio/"><img src="docs/screenshot.jpg" alt="Glowfold Studio" width="820"></a>
+
+### [👉 Try it free · Pruébalo gratis](https://juanogloja.github.io/glowfold-studio/)
+
+</div>
 
 Three tiny creative tools that work on their own or pass an image from one to the next:
 
@@ -32,4 +39,10 @@ Files stay in your browser. Moving an image between modes uses temporary local b
 - CSS 3D hinges and local PDF.js rendering for the folding viewer.
 - See [third-party dependencies](THIRD_PARTY.md) for pinned sources and notices.
 
-Made something cool? Tag me on Instagram: **[@diegx_xd_gl](https://www.instagram.com/diegx_xd_gl/)**. If you enjoyed the tools or want to revisit the code, a GitHub star helps people find it.
+The live site is deployed by [GitHub Actions](.github/workflows/pages.yml): every push to `main` fetches the pinned assets, verifies their hashes and publishes `dist/`.
+
+## 💜 Support
+
+- ⭐ **Star this repo**: it really helps people find it.
+- 📸 **Follow [@diegx_xd_gl](https://www.instagram.com/diegx_xd_gl/) on Instagram**: a new experiment every day. Made something cool? Tag me and I'll share it.
+- 🧪 More free tools at **[Juano Labs](https://juanogloja.github.io/juano/)**.
